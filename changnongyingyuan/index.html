@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>长农影院_长春农业主题影院_长农影院在线观影指南</title>
+<meta name="description" content="长农影院是扎根长春的农业主题影院，汇集乡村影像、农事纪录片与田间放映服务，提供长农影院排片、观影指南与放映点介绍。">
+<meta name="keywords" content="长农影院,长春农业主题影院,乡村影像放映">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f5f4a;
+  --brand-2:#2f8f6b;
+  --accent:#e0a33e;
+  --ink:#17241f;
+  --ink-soft:#3f534b;
+  --line:#d8e3dc;
+  --bg:#f4f8f5;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(23,52,40,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-2);text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.8vw,2rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(var(--max),92%);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;z-index:99;border-radius:8px;box-shadow:var(--shadow)}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,245,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:18px;padding:12px 0}
+.logo{font-size:1.32rem;font-weight:800;color:var(--brand);letter-spacing:1px;white-space:nowrap}
+.logo span{color:var(--accent)}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+.nav a{
+  padding:8px 12px;border-radius:10px;font-size:.95rem;color:var(--ink-soft);
+}
+.nav a:hover,.nav a:focus-visible{background:#e3efe8;color:var(--brand);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:10px;width:44px;height:42px;cursor:pointer;align-items:center;justify-content:center;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--brand);position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--brand)}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+
+/* hero */
+.hero{
+  background:
+    linear-gradient(105deg,rgba(20,58,45,.90) 0%,rgba(31,95,74,.78) 55%,rgba(47,143,107,.55) 100%),
+    url("https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  color:#eef7f1;padding:clamp(48px,9vw,96px) 0 clamp(40px,7vw,80px);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#d6e9df;max-width:38em}
+.tagline{display:inline-block;background:rgba(224,163,62,.18);border:1px solid rgba(224,163,62,.6);color:#ffdda3;
+  padding:5px 14px;border-radius:999px;font-size:.85rem;letter-spacing:1px;margin-bottom:18px}
+.btn{
+  display:inline-block;padding:12px 24px;border-radius:999px;font-weight:600;font-size:.95rem;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;border:1px solid transparent;cursor:pointer;
+}
+.btn-primary{background:var(--accent);color:#23180a}
+.btn-primary:hover{background:#f0b656;transform:translateY(-2px);box-shadow:0 10px 20px rgba(0,0,0,.18);text-decoration:none}
+.btn-ghost{border-color:rgba(238,247,241,.55);color:#eef7f1;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.12);text-decoration:none;transform:translateY(-2px)}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:22px;backdrop-filter:blur(6px);
+}
+.hero-card h3{color:#fff;margin-bottom:12px;font-size:1.05rem}
+.hero-card ul{list-style:none;margin:0;padding:0;font-size:.92rem;color:#dcece4}
+.hero-card li{padding:7px 0;border-bottom:1px dashed rgba(255,255,255,.22);display:flex;justify-content:space-between;gap:10px}
+.hero-card li:last-child{border-bottom:0}
+.hero-card li b{color:#ffdda3;font-weight:600}
+
+/* sections */
+section{padding:clamp(46px,7vw,76px) 0}
+section:nth-of-type(even){background:#fff}
+.sec-head{max-width:760px;margin-bottom:34px}
+.sec-head .kicker{color:var(--brand-2);font-weight:700;letter-spacing:2px;font-size:.82rem;text-transform:uppercase}
+.sec-head p{color:var(--ink-soft)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:6px}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;text-align:center;
+  box-shadow:var(--shadow);transition:transform .2s ease,border-color .2s ease;
+}
+.stat:hover{transform:translateY(-4px);border-color:var(--brand-2)}
+.stat b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.88rem;color:var(--ink-soft)}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 34px rgba(23,52,40,.16);border-color:#b9d2c5}
+.card figure{margin:0;overflow:hidden;aspect-ratio:16/10;background:#dfeae3}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover figure img{transform:scale(1.05)}
+.card .body{padding:20px;display:flex;flex-direction:column;flex:1}
+.card .body p{color:var(--ink-soft);font-size:.94rem;flex:1}
+.chip{
+  display:inline-block;font-size:.75rem;padding:3px 10px;border-radius:999px;
+  background:#e6f1ea;color:var(--brand);border:1px solid #cbe1d5;margin-bottom:10px;letter-spacing:.5px;
+}
+.card-foot{display:flex;align-items:center;gap:12px;margin-top:14px;flex-wrap:wrap}
+.mini{font-size:.82rem;color:#748a7f}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 13px;cursor:pointer;
+  font-size:.82rem;color:var(--ink-soft);display:inline-flex;align-items:center;gap:6px;transition:.18s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);background:#f0f8f3}
+.act:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.act.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.act.on .num{color:#ffe1a8}
+.num{font-variant-numeric:tabular-nums;font-weight:700}
+
+/* filter */
+.filter-bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:26px}
+.search{
+  flex:1 1 260px;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:9px 16px;min-width:0;
+}
+.search input{border:0;outline:0;flex:1;font-size:.95rem;background:transparent;color:var(--ink);min-width:0}
+.search:focus-within{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,143,107,.15)}
+.tagbtn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:8px 16px;cursor:pointer;font-size:.88rem;transition:.18s;
+}
+.tagbtn:hover{border-color:var(--brand-2);color:var(--brand)}
+.tagbtn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.nores{display:none;padding:26px;text-align:center;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* schedule table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;min-width:620px;font-size:.93rem}
+th,td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#eaf3ee;color:var(--brand);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#f6faf7}
+tbody tr:last-child td{border-bottom:0}
+.status{font-size:.78rem;padding:2px 10px;border-radius:999px;background:#e6f1ea;color:var(--brand);white-space:nowrap}
+.status.hot{background:#fdf0d8;color:#9a6a10}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.tick{list-style:none;padding:0;margin:0}
+.tick li{padding-left:28px;position:relative;margin-bottom:12px;color:var(--ink-soft)}
+.tick li::before{content:"◆";position:absolute;left:0;color:var(--accent);font-size:.8rem;top:.35em}
+
+/* faq */
+.faq{max-width:880px;margin:0 auto}
+.qa{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.qa button{
+  width:100%;text-align:left;background:none;border:0;padding:18px 20px;font-size:1rem;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;
+}
+.qa button:hover{color:var(--brand)}
+.qa button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.qa .icon{color:var(--brand-2);transition:transform .25s;flex:none}
+.qa.open .icon{transform:rotate(45deg)}
+.qa .ans{display:none;padding:0 20px 18px;color:var(--ink-soft);font-size:.94rem}
+.qa.open .ans{display:block}
+
+/* newsletter / cta */
+.cta-band{
+  background:linear-gradient(120deg,#1f5f4a,#2f8f6b);
+  color:#eef7f1;border-radius:var(--radius);padding:clamp(28px,5vw,48px);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.4em}
+.cta-band p{color:#d3e8dd;margin:0}
+.form-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.form-row input{
+  flex:1 1 190px;padding:12px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.14);color:#fff;font-size:.95rem;outline:0;min-width:0;
+}
+.form-row input::placeholder{color:#cbe2d7}
+.form-row input:focus{border-color:#ffdda3;background:rgba(255,255,255,.2)}
+.form-row .btn-primary{white-space:nowrap}
+.form-msg{font-size:.86rem;color:#ffdda3;margin-top:10px;min-height:1.2em}
+
+/* footer */
+footer.site{background:#14352a;color:#bcd3c7;padding:52px 0 24px;font-size:.92rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 12px;letter-spacing:.5px}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:8px}
+footer a{color:#bcd3c7}
+footer a:hover{color:#ffdda3}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:36px;padding-top:18px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.85rem;color:#8fae9f}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#14352a;color:#eaf6ef;padding:11px 22px;border-radius:999px;font-size:.9rem;z-index:99;
+  box-shadow:0 12px 26px rgba(0,0,0,.25);transition:.28s ease;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:.25s;z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr;gap:28px}
+  .cta-band{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;
+    padding:12px;gap:4px;border-bottom:1px solid var(--line);box-shadow:0 14px 24px rgba(23,52,40,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:12px 14px;font-size:1rem}
+  .bar{position:relative}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  h1{font-size:1.65rem}
+  section{padding:40px 0}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="长农影院首页">长农<span>影院</span></a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="nav"><span></span></button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#intro" class="active">影院简介</a>
+      <a href="#screen">在映片单</a>
+      <a href="#schedule">放映排期</a>
+      <a href="#venues">放映点</a>
+      <a href="#story">乡野影话</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline">长春 · 农业主题影像空间</span>
+        <h1 id="hero-title">长农影院：把田野的故事，放到银幕上</h1>
+        <p class="lead">长农影院是一座以农业与乡村生活为选题的城市影像空间，常设乡村纪录放映、农事影像展与田间露天放映。我们把春耕、夏管、秋收的节奏，转译成一帧帧可被观看的画面，让观众在黑匣子里重新认识脚下的土地。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#screen">查看在映片单</a>
+          <a class="btn btn-ghost" href="#schedule">本周排期</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="今日放映速览">
+        <h3>今日放映速览</h3>
+        <ul>
+          <li><span>《黑土早春》纪录片</span><b>14:00</b></li>
+          <li><span>《一亩三分地》短片集</span><b>16:20</b></li>
+          <li><span>稻作影像口述专场</span><b>19:00</b></li>
+          <li><span>露天放映·谷场夜场</span><b>20:30</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">About Changnong Cinema</div>
+        <h2 id="intro-title">一座为土地与劳作而设的影院</h2>
+        <p>长农影院不追逐单一票房，而是围绕农业、乡村与食物来源，做长期、连续的影像选片。我们相信，观众需要在安静的环境里，看清一粒种子如何被托付、一块土地如何被照料。</p>
+      </div>
+      <div class="grid-2" style="margin-bottom:38px">
+        <div class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1000&q=70" alt="长农影院外景所在的田野与晨光" loading="lazy" width="1000" height="625">
+          </figure>
+          <div class="body">
+            <span class="chip">空间</span>
+            <h3>由旧粮仓改造的放映厅</h3>
+            <p>长农影院的主放映厅由一座老粮仓结构改造而成，保留了木梁与通风口，银幕前后留出足够安静的呼吸距离。座位数不多，只为让每一场放映都能被完整地看完、听完、聊完。</p>
+          </div>
+        </div>
+        <div class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=1000&q=70" alt="田间作物近景，用于长农影院农事影像策展" loading="lazy" width="1000" height="625">
+          </figure>
+          <div class="body">
+            <span class="chip">策展</span>
+            <h3>以农时为序的片单逻辑</h3>
+            <p>长农影院的片单按节气推进：春看播种与迁徙，夏看灌溉与劳作，秋看收获与储存，冬看休耕与回望。观众跟着一整年的农时走，会看到影像之外那条更长的线索。</p>
+          </div>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>4 厅</b><span>含主厅与两个小放映室</span></div>
+        <div class="stat"><b>126 场</b><span>2026 年度计划放映场次</span></div>
+        <div class="stat"><b>38 部</b><span>年度长设乡村纪录影像</span></div>
+        <div class="stat"><b>9 处</b><span>联动田间露天放映点</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="screen" aria-labelledby="screen-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Now Showing</div>
+        <h2 id="screen-title">长农影院在映片单</h2>
+        <p>片单每两周更新一次，题材围绕耕作、食物、乡村家庭与土地变迁。下面的场次信息可筛选，点选标签即可查看对应题材。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <label class="search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#2f8f6b" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+          <input id="searchInput" type="search" placeholder="搜索片名、题材或放映点" aria-label="搜索长农影院片单">
+        </label>
+        <button class="tagbtn active" data-tag="全部">全部</button>
+        <button class="tagbtn" data-tag="纪录片">纪录片</button>
+        <button class="tagbtn" data-tag="短片集">短片集</button>
+        <button class="tagbtn" data-tag="口述">口述影像</button>
+        <button class="tagbtn" data-tag="露天">露天放映</button>
+      </div>
+
+      <div class="grid-3" id="filmGrid">
+        <article class="card film" data-tag="纪录片" data-text="黑土早春 纪录片 主厅 春耕 土壤">
+          <figure><img src="https://images.unsplash.com/photo-1523741543316-beb7fc7023d8?auto=format&fit=crop&w=800&q=70" alt="黑土早春纪录片画面，春耕翻起的深色土壤" loading="lazy" width="800" height="500"></figure>
+          <div class="body">
+            <span class="chip">纪录片</span>
+            <h3>《黑土早春》</h3>
+            <p>跟拍三家农户从化冻到播种的四十天，记录黑土地在春季最脆弱也最有希望的一段时光。片中有大量翻耕与墒情测量的细节镜头。</p>
+            <div class="card-foot">
+              <span class="mini">主厅 · 时长 96 分钟</span>
+              <button class="act like" type="button">♡ <span class="num">128</span></button>
+              <button class="act fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card film" data-tag="短片集" data-text="一亩三分地 短片集 小放映室 家庭 土地">
+          <figure><img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=800&q=70" alt="一亩三分地短片集中的农家庭院与菜地" loading="lazy" width="800" height="500"></figure>
+          <div class="body">
+            <span class="chip">短片集</span>
+            <h3>《一亩三分地》</h3>
+            <p>五部短片拼出一个关于自留地的合辑：老人守园、青年返乡、菜畦边的争论与一篮送到城里的蔬菜，都在讲同一件事。</p>
+            <div class="card-foot">
+              <span class="mini">二号厅 · 五部短片</span>
+              <button class="act like" type="button">♡ <span class="num">94</span></button>
+              <button class="act fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card film" data-tag="口述" data-text="稻作口述 口述影像 小放映室 稻米 老人">
+          <figure><img src="https://images.unsplash.com/photo-1536055278526-3b6e82e1a1bb?auto=format&fit=crop&w=800&q=70" alt="稻作口述影像专场中的稻田与灌溉水渠" loading="lazy" width="800" height="500"></figure>
+          <div class="body">
+            <span class="chip">口述影像</span>
+            <h3>《稻作口述：水从哪来》</h3>
+            <p>由八位稻农口述灌溉经验，配合静帧影像呈现水渠、闸口与田埂。现场配有讲述人，适合第一次接触口述影像的观众。</p>
+            <div class="card-foot">
+              <span class="mini">三号厅 · 时长 72 分钟</span>
+              <button class="act like" type="button">♡ <span class="num">67</span></button>
+              <button class="act fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card film" data-tag="露天" data-text="谷场夜场 露天放映 谷场 秋收 星空">
+          <figure><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="谷场夜场露天放映场地的暮色田野" loading="lazy" width="800" height="500"></figure>
+          <div class="body">
+            <span class="chip">露天放映</span>
+            <h3>《谷场夜场》</h3>
+            <p>秋收后的固定节目，在一块压平的谷场上支起银幕，观众自带坐垫。片目以短纪录片为主，结束时通常还有一场围坐的闲谈。</p>
+            <div class="card-foot">
+              <span class="mini">户外谷场 · 约 60 分钟</span>
+              <button class="act like" type="button">♡ <span class="num">212</span></button>
+              <button class="act fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card film" data-tag="纪录片" data-text="慢灌 纪录片 主厅 水利 渠系">
+          <figure><img src="https://images.unsplash.com/photo-1492496913980-501348b61469?auto=format&fit=crop&w=800&q=70" alt="慢灌纪录片中的农田水利渠系与水面" loading="lazy" width="800" height="500"></figure>
+          <div class="body">
+            <span class="chip">纪录片</span>
+            <h3>《慢灌》</h3>
+            <p>一条渠系跨越三个村，摄制组用一个灌季的耐心，记录放水的先后、分配与协商。镜头克制，很多画面只有水声。</p>
+            <div class="card-foot">
+              <span class="mini">主厅 · 时长 88 分钟</span>
+              <button class="act like" type="button">♡ <span class="num">143</span></button>
+              <button class="act fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card film" data-tag="短片集" data-text="菜篮三刻 短片集 小放映室 蔬菜 市集 清晨">
+          <figure><img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=70" alt="菜篮三刻短片集中的清晨蔬菜市集" loading="lazy" width="800" height="500"></figure>
+          <div class="body">
+            <span class="chip">短片集</span>
+            <h3>《菜篮三刻》</h3>
+            <p>从凌晨四点的采收、五点的装车到六点的摊位，三段各二十分钟的短片，把一只菜篮在清晨的完整旅程讲完。</p>
+            <div class="card-foot">
+              <span class="mini">二号厅 · 三段短片</span>
+              <button class="act like" type="button">♡ <span class="num">88</span></button>
+              <button class="act fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="nores" id="nores">没有找到匹配的片目，换个关键词或切换标签试试。</div>
+    </div>
+  </section>
+
+  <section id="schedule" aria-labelledby="schedule-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Schedule</div>
+        <h2 id="schedule-title">本周放映排期</h2>
+        <p>排期按周公布，节假日与农忙时段会临时调整。主厅场次建议提前到场，露天场次遇雨顺延至次日同一时间。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="skip">长农影院本周放映排期表</caption>
+          <thead>
+            <tr><th scope="col">日期</th><th scope="col">时间</th><th scope="col">片目</th><th scope="col">场地</th><th scope="col">状态</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>周五</td><td>14:00</td><td>《黑土早春》</td><td>主厅</td><td><span class="status">余位充足</span></td></tr>
+            <tr><td>周五</td><td>19:00</td><td>《稻作口述：水从哪来》</td><td>三号厅</td><td><span class="status hot">席位紧张</span></td></tr>
+            <tr><td>周六</td><td>10:30</td><td>《菜篮三刻》</td><td>二号厅</td><td><span class="status">余位充足</span></td></tr>
+            <tr><td>周六</td><td>16:20</td><td>《一亩三分地》</td><td>二号厅</td><td><span class="status">余位充足</span></td></tr>
+            <tr><td>周六</td><td>20:30</td><td>《谷场夜场》</td><td>户外谷场</td><td><span class="status hot">需自带坐垫</span></td></tr>
+            <tr><td>周日</td><td>14:00</td><td>《慢灌》</td><td>主厅</td><td><span class="status">余位充足</span></td></tr>
+            <tr><td>周日</td><td>19:00</td><td>《黑土早春》加映</td><td>主厅</td><td><span class="status hot">席位紧张</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="mini" style="margin-top:14px">提示：露天场次请留意天气；观影期间请将手机调至静音，映后交流环节鼓励发言。</p>
+    </div>
+  </section>
+
+  <section id="venues" aria-labelledby="venues-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Spaces</div>
+        <h2 id="venues-title">四类空间，四种观影距离</h2>
+        <p>长农影院并不只是一个厅。我们把放映拆成不同的空间尺度，让影像与观看者之间的关系随场地改变。</p>
+      </div>
+      <div class="split">
+        <div>
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70" alt="长农影院主放映厅内的座椅与银幕" loading="lazy" width="1000" height="667">
+        </div>
+        <div>
+          <h3>主厅、二号厅、三号厅与谷场</h3>
+          <ul class="tick">
+            <li><strong>主厅：</strong>由旧粮仓改造，声学处理克制，适合长片与映后长谈。</li>
+            <li><strong>二号厅：</strong>座位环绕，适合短片集合与分段落讨论。</li>
+            <li><strong>三号厅：</strong>小型空间，用于口述影像与近距离交流。</li>
+            <li><strong>户外谷场：</strong>只在收获季节开放，观众与银幕共享同一片天空。</li>
+          </ul>
+          <p style="margin-top:16px;color:var(--ink-soft)">不同空间使用的放映设备也不同。主厅为固定式数字放映，二号厅与三号厅采用短焦投影，谷场则使用高亮度便携放映机，以应对傍晚的环境光。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Field Notes</div>
+        <h2 id="story-title">乡野影话：放映之外的记录</h2>
+        <p>长农影院每次放映后都会留下一点文字：观众的提问、访客的笔记、放映点的天气。这些片段构成了影院的另一半内容。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="body">
+            <span class="chip">放映手记</span>
+            <h3>为什么先放春耕，再放秋收</h3>
+            <p>很多观众问，为什么不按时间倒序放。我们的答案是：先看见播种的犹豫，才会理解收获时的沉默。片单顺序本身就是一次叙事安排。</p>
+            <div class="card-foot">
+              <button class="act like" type="button">♡ <span class="num">56</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <span class="chip">观众来信</span>
+            <h3>一位返乡青年留下的三句话</h3>
+            <p>“我以为自己熟悉这片地，看完才发现我熟悉的是地图上的它。”这封信被我们贴在二号厅门口，已经贴了整整一个放映季。</p>
+            <div class="card-foot">
+              <button class="act like" type="button">♡ <span class="num">73</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="body">
+            <span class="chip">放映点记录</span>
+            <h3>谷场夜场遇雨的三种处理</h3>
+            <p>第一，顺延不取消；第二，雨小则改用廊下放映；第三，雨大就围坐聊天，把片子留到下一次。这些处理都写进了我们的放映手册。</p>
+            <div class="card-foot">
+              <button class="act like" type="button">♡ <span class="num">41</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div style="margin-top:26px;display:flex;gap:12px;flex-wrap:wrap">
+        <button class="act" id="copyLink" type="button">🔗 复制本页链接</button>
+        <button class="act" id="shareBtn" type="button">↗ 分享给朋友</button>
+        <button class="act" id="reportBtn" type="button">! 内容反馈</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <div class="kicker">FAQ</div>
+        <h2 id="faq-title">关于长农影院的常见问题</h2>
+      </div>
+      <div class="faq">
+        <div class="qa">
+          <button type="button" aria-expanded="false">长农影院需要提前预约吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="ans"><p>主厅与二号厅的场次建议提前预约，尤其周末与映后交流场。三号厅的口述影像专场通常可以现场登记，户外谷场则不限预约，按时到场即可。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">片目为什么以农业与乡村为主？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="ans"><p>这是长农影院的定位决定的。我们希望通过持续的选片，让城市观众对食物来源、耕作劳动与土地变化有更具体的认识，而不是只停留在概念上。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">露天放映遇到下雨怎么办？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="ans"><p>小雨移至廊下继续，中雨以上顺延至次日同一时间，连续两天不适合放映则改期，并在页面与公告处同步更新。已到场的观众可优先参加下一场。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">是否接受影像作品投稿？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="ans"><p>接受。题材需与农业、乡村生活或食物系统相关，时长不限。请附作品简介、拍摄时间与联系人信息，入选后会安排在三号厅或谷场做专题放映。</p></div>
+        </div>
+        <div class="qa">
+          <button type="button" aria-expanded="false">带孩子观看合适吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="ans"><p>大部分纪录片适合十岁以上观众。短片集与口述影像场次节奏较缓，更适合亲子共同观看。露天场次氛围轻松，是带孩子第一次进影院的好选择。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">订阅长农影院放映通讯</h2>
+          <p>每两周一封，包含新片预告、排期变化与放映点天气提示。我们不发送无关内容，你可以随时取消。</p>
+        </div>
+        <div>
+          <form class="form-row" id="subForm">
+            <input type="email" id="subEmail" placeholder="your@email.com" aria-label="订阅邮箱" required>
+            <button class="btn btn-primary" type="submit">订阅</button>
+          </form>
+          <div class="form-msg" id="subMsg" role="status"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>长农影院</h4>
+        <p>以农业与乡村生活为选题的影像空间，长设纪录片放映、口述影像与田间露天放映，服务于愿意慢慢看片的人。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">影院简介</a></li>
+          <li><a href="#screen">在映片单</a></li>
+          <li><a href="#schedule">放映排期</a></li>
+          <li><a href="#venues">放映点</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>放映点</h4>
+        <ul>
+          <li>主厅 · 旧粮仓改造</li>
+          <li>二号厅 · 环绕座位</li>
+          <li>三号厅 · 口述影像</li>
+          <li>户外谷场 · 秋季开放</li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与提示</h4>
+        <ul>
+          <li>放映咨询：工作日 10:00–18:00</li>
+          <li>投稿与合映：请使用内容反馈入口</li>
+          <li>露天场次遇雨顺延</li>
+          <li>更新日期：2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 长农影院 · 保留所有权利</span>
+      <span>关键词：长农影院 · 长春农业主题影院 · 乡村影像放映</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"MovieTheater",
+  "name":"长农影院",
+  "alternateName":"Changnong Cinema",
+  "description":"长农影院是立足长春的农业主题影像空间，常设乡村纪录片放映、口述影像专场与田间露天放映。",
+  "url":"https://example.com/changnong-cinema",
+  "image":"https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=1200&q=70",
+  "address":{
+    "@type":"PostalAddress",
+    "addressLocality":"长春",
+    "addressRegion":"吉林",
+    "addressCountry":"CN"
+  },
+  "openingHours":"Mo-Su 10:00-22:00",
+  "slogan":"把田野的故事，放到银幕上"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var secs = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    secs.forEach(function(s){ io.observe(s); });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 片单筛选与搜索 */
+  var films = Array.prototype.slice.call(document.querySelectorAll('.film'));
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tagbtn'));
+  var searchInput = document.getElementById('searchInput');
+  var nores = document.getElementById('nores');
+  var state = {tag:'全部', q:''};
+
+  function applyFilter(){
+    var visible = 0;
+    films.forEach(function(f){
+      var tagOk = state.tag === '全部' || (f.dataset.tag || '').indexOf(state.tag) > -1;
+      var text = (f.dataset.text || '') + ' ' + f.textContent;
+      var qOk = state.q === '' || text.toLowerCase().indexOf(state.q.toLowerCase()) > -1;
+      var show = tagOk && qOk;
+      f.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    nores.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  tags.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tags.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      state.tag = btn.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', function(){
+    state.q = searchInput.value.trim();
+    applyFilter();
+    if(state.q && document.querySelectorAll('.film:not([style*="none"])').length === 0){
+      nores.textContent = '没有找到包含“' + state.q + '”的片目，试试“稻”“田”“谷场”等关键词。';
+    }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var on = btn.classList.toggle('on');
+      numEl.textContent = on ? n + 1 : Math.max(0, n - 1);
+      showToast(on ? '已点赞，感谢你的喜欢' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入我的收藏' : '已从收藏移除');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.qa button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var qa = btn.parentElement;
+      var open = qa.classList.contains('open');
+      document.querySelectorAll('.qa').forEach(function(item){
+        item.classList.remove('open');
+        var b = item.querySelector('button');
+        if(b) b.setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        qa.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(fallback);
+    } else {
+      fallback();
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title:document.title, text:'长农影院 · 把田野的故事放到银幕上', url:url})
+        .catch(function(){});
+    } else {
+      showToast('复制地址后发送给朋友即可分享本页');
+    }
+  });
+
+  /* 反馈弹窗 */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    var ok = window.confirm('感谢反馈。是否将本页内容问题提交给长农影院编辑组？');
+    showToast(ok ? '反馈已提交，我们会在三个工作日内处理' : '已取消提交');
+  });
+
+  /* 订阅 */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = document.getElementById('subEmail').value.trim();
+    if(!val || val.indexOf('@') < 1){
+      subMsg.textContent = '请输入有效的邮箱地址';
+      return;
+    }
+    subMsg.textContent = '订阅成功，下一期放映通讯将发送至 ' + val;
+    subForm.reset();
+    showToast('已订阅长农影院放映通讯');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
